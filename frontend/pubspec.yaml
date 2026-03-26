@@ -1,0 +1,43 @@
+name: project
+description: "A new Flutter project."
+publish_to: 'none'
+version: 0.1.0
+
+environment:
+  sdk: ^3.10.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  tabler_icons: ^2.5.0+1
+  flutter_bloc: ^9.1.1 
+  image_picker: ^1.0.4
+  path_provider: ^2.0.15
+  get_it: ^9.1.1
+  shared_preferences: ^2.1.1
+  http: ^1.1.0
+  sqflite: ^2.2.8+4
+  path: ^1.8.3
+  bloc: ^9.1.0
+  equatable: ^2.0.5
+  connectivity_plus: ^7.0.0
+  flutter_localizations:
+    sdk: flutter
+  firebase_messaging: ^16.1.0
+  firebase_core: ^4.3.0
+  flutter_local_notifications: ^19.5.0
+  cached_network_image: ^3.4.1
+ 
+  
+
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  generate: true
+  uses-material-design: true
+  assets:
+    - lib/assets/images/

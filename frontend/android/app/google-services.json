@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "436252894384",
+    "project_id": "dellala-bd092",
+    "storage_bucket": "dellala-bd092.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:436252894384:android:2e07dd10f62f3d7b704775",
+        "android_client_info": {
+          "package_name": "com.example.project"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBTs5UtbEmHp-EnWnizSmCyRVXbW5uDBB4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
